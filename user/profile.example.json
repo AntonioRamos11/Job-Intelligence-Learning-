@@ -1,0 +1,9 @@
+{
+  "name": "Your Name",
+  "skills": [
+    { "key": "python", "level": 3, "years": 2 },
+    { "key": "numpy", "level": 2, "years": 1 },
+    { "key": "pandas", "level": 2, "years": 1 },
+    { "key": "sql", "level": 2, "years": 1 }
+  ]
+}

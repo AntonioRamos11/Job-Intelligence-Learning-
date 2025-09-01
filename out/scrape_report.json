@@ -1,0 +1,281 @@
+{
+  "summary": {
+    "jobs": 7,
+    "unique_missing_skills": 19
+  },
+  "jobs": [
+    {
+      "id": "1097929",
+      "title": "Engineering Lead",
+      "company": "Aragon",
+      "location": "Remote",
+      "source": "remoteok",
+      "url": "https://remoteOK.com/remote-jobs/remote-engineering-lead-aragon-1097929",
+      "skills": [
+        "javascript",
+        "node",
+        "react",
+        "security",
+        "typescript"
+      ],
+      "match": {
+        "match_score": 0.0,
+        "have": [],
+        "missing": [
+          "javascript",
+          "node",
+          "react",
+          "security",
+          "typescript"
+        ]
+      }
+    },
+    {
+      "id": "1095763",
+      "title": "Manager Business Intelligence",
+      "company": "Bullish US LLC",
+      "location": "New York",
+      "source": "remoteok",
+      "url": "https://remoteOK.com/remote-jobs/remote-manager-business-intelligence-bullish-us-llc-1095763",
+      "skills": [
+        "python",
+        "security"
+      ],
+      "match": {
+        "match_score": 50.0,
+        "have": [
+          "python"
+        ],
+        "missing": [
+          "security"
+        ]
+      }
+    },
+    {
+      "id": "1095227",
+      "title": "Senior Engineer Production Operations",
+      "company": "Greenlight Financial Technology",
+      "location": "Atlanta (Remote Friendly)",
+      "source": "remoteok",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-engineer-production-operations-greenlight-financial-technology-1095227",
+      "skills": [
+        "aws",
+        "bash",
+        "docker",
+        "go",
+        "kubernetes",
+        "python",
+        "security",
+        "terraform"
+      ],
+      "match": {
+        "match_score": 12.5,
+        "have": [
+          "python"
+        ],
+        "missing": [
+          "aws",
+          "bash",
+          "docker",
+          "go",
+          "kubernetes",
+          "security",
+          "terraform"
+        ]
+      }
+    },
+    {
+      "id": "2054172",
+      "title": "Regional Maintenance Manager",
+      "company": "Highlandfleets 2",
+      "location": "USA",
+      "source": "remotive",
+      "url": "https://remotive.com/remote-jobs/project-management/regional-maintenance-manager-2054172",
+      "skills": [],
+      "match": {
+        "match_score": 0.0,
+        "have": [],
+        "missing": []
+      }
+    },
+    {
+      "id": "2054061",
+      "title": "Full Stack Developer",
+      "company": "Getwingapp",
+      "location": "India",
+      "source": "remotive",
+      "url": "https://remotive.com/remote-jobs/software-dev/full-stack-developer-2054061",
+      "skills": [
+        "aws",
+        "azure",
+        "docker",
+        "gcp",
+        "go",
+        "graphql",
+        "javascript",
+        "kubernetes",
+        "mongodb",
+        "node",
+        "python",
+        "react",
+        "rest",
+        "security",
+        "sql",
+        "typescript"
+      ],
+      "match": {
+        "match_score": 12.5,
+        "have": [
+          "python",
+          "sql"
+        ],
+        "missing": [
+          "aws",
+          "azure",
+          "docker",
+          "gcp",
+          "go",
+          "graphql",
+          "javascript",
+          "kubernetes",
+          "mongodb",
+          "node",
+          "react",
+          "rest",
+          "security",
+          "typescript"
+        ]
+      }
+    },
+    {
+      "id": "2054202",
+      "title": "Senior Director, Analytics",
+      "company": "Experian",
+      "location": "USA",
+      "source": "remotive",
+      "url": "https://remotive.com/remote-jobs/data/senior-director-analytics-2054202",
+      "skills": [
+        "python",
+        "sql"
+      ],
+      "match": {
+        "match_score": 100.0,
+        "have": [
+          "python",
+          "sql"
+        ],
+        "missing": []
+      }
+    },
+    {
+      "id": "2054176",
+      "title": "Implementation & Project Specialist \u2013 AI Solutions",
+      "company": "PuroClean Corporate",
+      "location": "USA",
+      "source": "remotive",
+      "url": "https://remotive.com/remote-jobs/project-management/implementation-project-specialist-ai-solutions-2054176",
+      "skills": [
+        "aws",
+        "azure",
+        "computer-vision",
+        "nlp",
+        "security",
+        "soc"
+      ],
+      "match": {
+        "match_score": 0.0,
+        "have": [],
+        "missing": [
+          "aws",
+          "azure",
+          "computer-vision",
+          "nlp",
+          "security",
+          "soc"
+        ]
+      }
+    }
+  ],
+  "learning_plan": [
+    {
+      "skill": "security",
+      "demand": 5,
+      "resources": []
+    },
+    {
+      "skill": "aws",
+      "demand": 3,
+      "resources": [
+        {
+          "title": "AWS Skill Builder (free)",
+          "url": "https://explore.skillbuilder.aws/"
+        }
+      ]
+    },
+    {
+      "skill": "javascript",
+      "demand": 2,
+      "resources": []
+    },
+    {
+      "skill": "node",
+      "demand": 2,
+      "resources": [
+        {
+          "title": "Node.js Docs",
+          "url": "https://nodejs.org/en/learn"
+        }
+      ]
+    },
+    {
+      "skill": "react",
+      "demand": 2,
+      "resources": [
+        {
+          "title": "React Docs (Beta) Learn",
+          "url": "https://react.dev/learn"
+        }
+      ]
+    },
+    {
+      "skill": "typescript",
+      "demand": 2,
+      "resources": []
+    },
+    {
+      "skill": "docker",
+      "demand": 2,
+      "resources": [
+        {
+          "title": "Docker Getting Started",
+          "url": "https://docs.docker.com/get-started/"
+        }
+      ]
+    },
+    {
+      "skill": "go",
+      "demand": 2,
+      "resources": []
+    },
+    {
+      "skill": "kubernetes",
+      "demand": 2,
+      "resources": [
+        {
+          "title": "Kubernetes Basics",
+          "url": "https://kubernetes.io/docs/tutorials/kubernetes-basics/"
+        }
+      ]
+    },
+    {
+      "skill": "azure",
+      "demand": 2,
+      "resources": [
+        {
+          "title": "Microsoft Learn: Azure",
+          "url": "https://learn.microsoft.com/azure/"
+        }
+      ]
+    }
+  ]
+}

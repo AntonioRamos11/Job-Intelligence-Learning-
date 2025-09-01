@@ -1,0 +1,138 @@
+{
+  "summary": {
+    "jobs": 3,
+    "unique_missing_skills": 11
+  },
+  "jobs": [
+    {
+      "id": "1",
+      "title": "Data Scientist",
+      "company": "Acme Corp",
+      "location": "Remote",
+      "skills": [
+        "aws",
+        "docker",
+        "pandas",
+        "python",
+        "scikit-learn",
+        "sql"
+      ],
+      "match": {
+        "match_score": 50.0,
+        "have": [
+          "pandas",
+          "python",
+          "sql"
+        ],
+        "missing": [
+          "aws",
+          "docker",
+          "scikit-learn"
+        ]
+      }
+    },
+    {
+      "id": "2",
+      "title": "ML Engineer",
+      "company": "Beta Labs",
+      "location": "Buenos Aires",
+      "skills": [
+        "fastapi",
+        "gcp",
+        "kubernetes",
+        "pytorch",
+        "tensorflow"
+      ],
+      "match": {
+        "match_score": 0.0,
+        "have": [],
+        "missing": [
+          "fastapi",
+          "gcp",
+          "kubernetes",
+          "pytorch",
+          "tensorflow"
+        ]
+      }
+    },
+    {
+      "id": "3",
+      "title": "Backend Developer",
+      "company": "Gamma LLC",
+      "location": "Mexico City",
+      "skills": [
+        "django",
+        "docker",
+        "flask",
+        "python",
+        "react",
+        "sql"
+      ],
+      "match": {
+        "match_score": 33.3,
+        "have": [
+          "python",
+          "sql"
+        ],
+        "missing": [
+          "django",
+          "docker",
+          "flask",
+          "react"
+        ]
+      }
+    }
+  ],
+  "learning_plan": [
+    {
+      "skill": "docker",
+      "demand": 2,
+      "resources": [
+        {
+          "title": "Docker Getting Started",
+          "url": "https://docs.docker.com/get-started/"
+        }
+      ]
+    },
+    {
+      "skill": "aws",
+      "demand": 1,
+      "resources": [
+        {
+          "title": "AWS Skill Builder (free)",
+          "url": "https://explore.skillbuilder.aws/"
+        }
+      ]
+    },
+    {
+      "skill": "scikit-learn",
+      "demand": 1,
+      "resources": [
+        {
+          "title": "sklearn Tutorial",
+          "url": "https://scikit-learn.org/stable/tutorial/index.html"
+        }
+      ]
+    },
+    {
+      "skill": "fastapi",
+      "demand": 1,
+      "resources": [
+        {
+          "title": "FastAPI Tutorial",
+          "url": "https://fastapi.tiangolo.com/tutorial/"
+        }
+      ]
+    },
+    {
+      "skill": "gcp",
+      "demand": 1,
+      "resources": [
+        {
+          "title": "Google Cloud Training",
+          "url": "https://cloud.google.com/training"
+        }
+      ]
+    }
+  ]
+}

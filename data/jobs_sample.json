@@ -1,0 +1,29 @@
+[
+  {
+    "id": "1",
+    "title": "Data Scientist",
+    "company": "Acme Corp",
+    "location": "Remote",
+    "description": "We seek a Data Scientist with Python, pandas, scikit learn, and SQL. Experience with AWS and Docker is a plus.",
+    "requirements": "Python, Pandas, scikit-learn, SQL, AWS, Docker",
+    "date": "2025-08-20"
+  },
+  {
+    "id": "2",
+    "title": "ML Engineer",
+    "company": "Beta Labs",
+    "location": "Buenos Aires",
+    "description": "ML Engineer to productionize models using PyTorch or TensorFlow, FastAPI, and Kubernetes on GCP.",
+    "requirements": "PyTorch/TensorFlow, FastAPI, Kubernetes, GCP",
+    "date": "2025-08-25"
+  },
+  {
+    "id": "3",
+    "title": "Backend Developer",
+    "company": "Gamma LLC",
+    "location": "Mexico City",
+    "description": "Looking for a Backend Developer: Python, Django or Flask, SQL, Docker, and some React nice-to-have.",
+    "requirements": "Python, Django/Flask, SQL, Docker, React",
+    "date": "2025-08-18"
+  }
+]
